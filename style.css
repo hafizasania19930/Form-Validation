@@ -1,0 +1,116 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+
+    width: 100%;
+    height: 100vh;
+    background: url("https://i.pinimg.com/736x/b6/a7/84/b6a7849ce78e667bbe7dd4e75bc1d3fa.jpg") no-repeat;
+    background-size: cover;
+    
+}
+
+.box {
+
+    width: 400px;
+    position: relative;
+    padding: 20px 40px;
+    box-shadow:  2px 2px 5px #111112, -2px -2px 5px #89c9f3;
+    top: 25%;
+    left: 7%;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+}
+
+
+.signup-header {
+
+    font-size: 1rem;
+    text-align: center;
+    padding: 5px 8px;
+
+
+}
+
+
+.signup-body p {
+
+    margin-top: 20px;
+    position: relative;
+
+}
+.signup-body p i{
+
+    position: absolute;
+    top: 34px;
+    right: 16px;
+    color: black;
+    font-size: 20px;
+}
+
+.signup-body p span {
+
+    font-size:  18px;
+    font-weight: bold;
+    color: #070707;
+}
+.signup-body p label {
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-body p input {
+    
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 4px;
+    margin-block: 4px;
+    border: 1px solid black;
+    outline: none;
+    color: black;
+
+}
+
+.signup-body p input[type= "submit"]
+{
+
+    border: none;
+    background-color: #070707;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid black;
+
+}
+
+.signup-body p input[type= "submit"]:hover {
+
+    background-color: #39393c;
+}
+
+
+.signup-footer p {
+
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.signup-footer p a{ 
+
+    text-decoration: none;
+}
+
+.signup-footer p a:hover {
+
+    text-decoration: underline;
+}
